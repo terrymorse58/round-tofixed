@@ -3,8 +3,10 @@
   "version": "1.2.4",
   "description": "Correctly round JavaScript values to a fixed number of decimal places",
   "main": "index.min.js",
+  "types": "index.d.ts",
   "scripts": {
     "test": "node test/testround > test/testround-out.txt",
+    "dts":"tsc",
     "build": "bash build.sh"
   },
   "repository": {
@@ -20,5 +22,8 @@
   "directories": {
     "test": "test"
   },
-  "dependencies": {}
+  "dependencies": {},
+  "devDependencies": {
+    "typescript": "^5.9.2"
+  }
 }
